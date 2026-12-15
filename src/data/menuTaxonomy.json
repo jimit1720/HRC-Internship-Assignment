@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 4,
+  "defaultMenuId": "restaurant",
+  "menus": [
+    {
+      "id": "restaurant",
+      "name": "Restaurant",
+      "label": "Restaurant Menu",
+      "tagline": "Indian Kitchen, Tandoor, Curries & Classics",
+      "categories": [
+        {
+          "id": "starters",
+          "name": "Starters",
+          "subcategories": [
+            { "id": "soups", "name": "Soups" },
+            { "id": "salads", "name": "Salads" },
+            { "id": "tandoor-small-plates", "name": "Tandoor & Small Plates" }
+          ]
+        },
+        {
+          "id": "mains",
+          "name": "Main Course",
+          "subcategories": [
+            { "id": "indian-curries", "name": "Indian Curries & Gravies" },
+            { "id": "global-mains", "name": "Global Grills & Curries" }
+          ]
+        },
+        {
+          "id": "rice-dal",
+          "name": "Rice & Dal",
+          "subcategories": [
+            { "id": "dal-dishes", "name": "Dal Dishes" },
+            { "id": "rice-biryani", "name": "Rice & Biryani" },
+            { "id": "rice-dal-combos", "name": "Rice & Dal Combos" }
+          ]
+        },
+        {
+          "id": "breads",
+          "name": "Breads",
+          "subcategories": [
+            { "id": "chapati-tandoori", "name": "Chapati & Tandoori Roti" },
+            { "id": "naan-paratha", "name": "Naan & Paratha" },
+            { "id": "garlic-breads", "name": "Garlic & Herb Breads" }
+          ]
+        },
+        {
+          "id": "accompaniments",
+          "name": "Accompaniments",
+          "subcategories": [
+            { "id": "papad-curd-raita", "name": "Papad, Curd & Raita" },
+            { "id": "chaas-lassi", "name": "Chaas & Lassi" }
+          ]
+        },
+        {
+          "id": "desserts",
+          "name": "Desserts",
+          "subcategories": [
+            { "id": "indian-sweets", "name": "Indian Classics" },
+            { "id": "patisserie", "name": "Tarts & Cheesecakes" }
+          ]
+        },
+        {
+          "id": "drinks",
+          "name": "Drinks",
+          "subcategories": [
+            { "id": "mocktails", "name": "Signature Mocktails" },
+            { "id": "coolers", "name": "Fresh Coolers" },
+            { "id": "water-aerated", "name": "Water & Aerated Drinks" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cafe",
+      "name": "Café",
+      "label": "Café Menu",
+      "tagline": "Artisan Coffee, Bakery, Pizzas & All-Day Plates",
+      "categories": [
+        {
+          "id": "pizza",
+          "name": "Pizza",
+          "subcategories": [
+            { "id": "veg-pizzas", "name": "Vegetarian Pizzas" },
+            { "id": "non-veg-pizzas", "name": "Signature Non-Veg Pizzas" }
+          ]
+        },
+        {
+          "id": "pasta",
+          "name": "Pasta",
+          "subcategories": [
+            { "id": "tomato-herb-pasta", "name": "Tomato & Herb Pastas" },
+            { "id": "creamy-pasta", "name": "Creamy Pastas" }
+          ]
+        },
+        {
+          "id": "burgers",
+          "name": "Burgers",
+          "subcategories": [
+            { "id": "veg-burgers", "name": "Veg & Plant-Forward Burgers" },
+            { "id": "chicken-burgers", "name": "Chicken Burgers" }
+          ]
+        },
+        {
+          "id": "sandwiches",
+          "name": "Sandwiches",
+          "subcategories": [
+            { "id": "focaccia-sourdough", "name": "Focaccia & Sourdough Toasts" },
+            { "id": "grilled-club", "name": "Grilled & Club Sandwiches" }
+          ]
+        },
+        {
+          "id": "snacks-fries",
+          "name": "Snacks & Fries",
+          "subcategories": [
+            { "id": "fries-sides", "name": "Fries & Loaded Sides" },
+            { "id": "small-bites", "name": "Savory Bites & Garlic Bread" }
+          ]
+        },
+        {
+          "id": "bakery",
+          "name": "Bakery",
+          "subcategories": [
+            { "id": "viennoiserie", "name": "Croissants & Viennoiserie" },
+            { "id": "muffins-loaves", "name": "Muffins & Tea Cakes" }
+          ]
+        },
+        {
+          "id": "desserts",
+          "name": "Desserts",
+          "subcategories": [
+            { "id": "tarts-cheesecakes", "name": "Tarts & Cheesecakes" },
+            { "id": "cafe-patisserie", "name": "Patisserie Favorites" }
+          ]
+        },
+        {
+          "id": "coffee",
+          "name": "Coffee",
+          "subcategories": [
+            { "id": "hot-espresso", "name": "Hot Espresso Bar" },
+            { "id": "cold-brew-iced", "name": "Cold Brew & Iced Coffee" }
+          ]
+        },
+        {
+          "id": "tea",
+          "name": "Tea",
+          "subcategories": [
+            { "id": "chai-hot-tea", "name": "Chai & Hot Infusions" },
+            { "id": "iced-tea", "name": "Iced Teas" }
+          ]
+        },
+        {
+          "id": "drinks",
+          "name": "Drinks",
+          "subcategories": [
+            { "id": "mocktails-coolers", "name": "Mocktails & Coolers" },
+            { "id": "shakes-smoothies", "name": "Shakes & Smoothies" },
+            { "id": "water-aerated", "name": "Water & Aerated Drinks" }
+          ]
+        }
+      ]
+    }
+  ]
+}

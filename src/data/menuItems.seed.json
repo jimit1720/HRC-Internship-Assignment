@@ -1,0 +1,2329 @@
+[
+  {
+    "id": "menu-str-01",
+    "sku": "STR-101",
+    "name": "Paneer Tikka Angara",
+    "categoryId": "starters",
+    "category": "Starters",
+    "price": 345,
+    "currency": "INR",
+    "dietary": "veg",
+    "dietaryTags": [
+      "veg"
+    ],
+    "available": true,
+    "prepTimeMins": 15,
+    "portion": "6 pcs",
+    "kitchenStation": "Tandoor",
+    "spiceLevel": "Medium",
+    "description": "Char-grilled cottage cheese cubes marinated in smoked hung curd and roasted spices, served with mint chutney.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "starters",
+        "subcategoryId": "tandoor-small-plates"
+      }
+    }
+  },
+  {
+    "id": "menu-str-02",
+    "sku": "STR-102",
+    "name": "Crispy Lotus Stem Honey Chilli",
+    "categoryId": "starters",
+    "category": "Starters",
+    "price": 325,
+    "currency": "INR",
+    "dietary": "veg",
+    "dietaryTags": [
+      "veg"
+    ],
+    "available": true,
+    "prepTimeMins": 12,
+    "portion": "220 g",
+    "kitchenStation": "Wok",
+    "spiceLevel": "Medium",
+    "description": "Crisp sliced lotus stem tossed with toasted sesame, spring onion, crushed red chilli, and wildflower honey-chilli glaze.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "starters",
+        "subcategoryId": "tandoor-small-plates"
+      }
+    }
+  },
+  {
+    "id": "menu-str-03",
+    "sku": "STR-103",
+    "name": "Malabar Pepper Chicken Roast",
+    "categoryId": "starters",
+    "category": "Starters",
+    "price": 395,
+    "currency": "INR",
+    "dietary": "non-veg",
+    "dietaryTags": [
+      "non-veg"
+    ],
+    "available": true,
+    "prepTimeMins": 18,
+    "portion": "240 g",
+    "kitchenStation": "Grill",
+    "spiceLevel": "Hot",
+    "description": "Pan-seared boneless chicken morsels finished with Tellicherry black pepper, curry leaves, and shallots.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "starters",
+        "subcategoryId": "tandoor-small-plates"
+      }
+    }
+  },
+  {
+    "id": "menu-str-04",
+    "sku": "STR-104",
+    "name": "Truffle Mushroom Arancini",
+    "categoryId": "starters",
+    "category": "Starters",
+    "price": 360,
+    "currency": "INR",
+    "dietary": "veg",
+    "dietaryTags": [
+      "veg"
+    ],
+    "available": false,
+    "prepTimeMins": 14,
+    "portion": "4 pcs",
+    "kitchenStation": "Hot Kitchen",
+    "spiceLevel": "Mild",
+    "description": "Crisp arborio rice croquettes filled with wild mushrooms and aged cheddar, served over garlic aioli.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "starters",
+        "subcategoryId": "tandoor-small-plates"
+      },
+      "cafe": {
+        "categoryId": "snacks-fries",
+        "subcategoryId": "small-bites"
+      }
+    }
+  },
+  {
+    "id": "rest-str-05",
+    "sku": "STR-105",
+    "name": "Roasted Tomato & Basil Shorba",
+    "categoryId": "starters",
+    "category": "Starters",
+    "price": 225,
+    "currency": "INR",
+    "dietary": "vegan",
+    "dietaryTags": [
+      "vegan"
+    ],
+    "available": true,
+    "prepTimeMins": 10,
+    "portion": "260 ml",
+    "kitchenStation": "Hot Kitchen",
+    "spiceLevel": "Mild",
+    "description": "Slow-roasted heirloom tomato soup infused with crushed coriander seeds, garlic, and cold-pressed basil olive oil.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "starters",
+        "subcategoryId": "soups"
+      }
+    }
+  },
+  {
+    "id": "rest-str-06",
+    "sku": "STR-106",
+    "name": "Sweet Corn & Pepper Chicken Soup",
+    "categoryId": "starters",
+    "category": "Starters",
+    "price": 265,
+    "currency": "INR",
+    "dietary": "non-veg",
+    "dietaryTags": [
+      "non-veg"
+    ],
+    "available": true,
+    "prepTimeMins": 12,
+    "portion": "280 ml",
+    "kitchenStation": "Wok",
+    "spiceLevel": "Mild",
+    "description": "Clear savoury chicken broth simmered with sweet corn kernels, shredded chicken, spring onion, and cracked white pepper.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "starters",
+        "subcategoryId": "soups"
+      }
+    }
+  },
+  {
+    "id": "rest-str-07",
+    "sku": "STR-107",
+    "name": "Kachumber & Chickpea Chaat Salad",
+    "categoryId": "starters",
+    "category": "Starters",
+    "price": 245,
+    "currency": "INR",
+    "dietary": "vegan",
+    "dietaryTags": [
+      "vegan"
+    ],
+    "available": true,
+    "prepTimeMins": 8,
+    "portion": "240 g",
+    "kitchenStation": "Garde Manger",
+    "spiceLevel": "Mild",
+    "description": "Crisp cucumber, heirloom tomato, red onion, boiled chickpeas, and pomegranate tossed in roasted cumin-lime dressing.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "starters",
+        "subcategoryId": "salads"
+      }
+    }
+  },
+  {
+    "id": "rest-str-08",
+    "sku": "STR-108",
+    "name": "Charred Chicken & Baby Gem Caesar",
+    "categoryId": "starters",
+    "category": "Starters",
+    "price": 355,
+    "currency": "INR",
+    "dietary": "non-veg",
+    "dietaryTags": [
+      "non-veg"
+    ],
+    "available": true,
+    "prepTimeMins": 12,
+    "portion": "260 g",
+    "kitchenStation": "Garde Manger",
+    "spiceLevel": "Mild",
+    "description": "Char-grilled herb chicken over crisp baby gem lettuce, shaved parmesan, garlic sourdough croutons, and classic Caesar dressing.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "starters",
+        "subcategoryId": "salads"
+      }
+    }
+  },
+  {
+    "id": "menu-main-02",
+    "sku": "MNS-202",
+    "name": "Old Delhi Butter Chicken",
+    "categoryId": "mains",
+    "category": "Main Course",
+    "price": 525,
+    "currency": "INR",
+    "dietary": "non-veg",
+    "dietaryTags": [
+      "non-veg"
+    ],
+    "available": true,
+    "prepTimeMins": 20,
+    "portion": "380 g",
+    "kitchenStation": "Indian Curry",
+    "spiceLevel": "Mild",
+    "description": "Tandoor-roasted chicken tikka folded into velvety heirloom tomato gravy with kasuri methi and cultured butter.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "mains",
+        "subcategoryId": "indian-curries"
+      }
+    }
+  },
+  {
+    "id": "rest-main-05",
+    "sku": "MNS-205",
+    "name": "Paneer Lababdar",
+    "categoryId": "mains",
+    "category": "Main Course",
+    "price": 435,
+    "currency": "INR",
+    "dietary": "veg",
+    "dietaryTags": [
+      "veg"
+    ],
+    "available": true,
+    "prepTimeMins": 18,
+    "portion": "360 g",
+    "kitchenStation": "Indian Curry",
+    "spiceLevel": "Medium",
+    "description": "Soft cottage cheese cubes simmered in rich tomato-cashew gravy finished with ginger juliennes, kasuri methi, and fresh cream.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "mains",
+        "subcategoryId": "indian-curries"
+      }
+    }
+  },
+  {
+    "id": "rest-main-06",
+    "sku": "MNS-206",
+    "name": "Kadai Subz Meloni",
+    "categoryId": "mains",
+    "category": "Main Course",
+    "price": 395,
+    "currency": "INR",
+    "dietary": "veg",
+    "dietaryTags": [
+      "veg"
+    ],
+    "available": true,
+    "prepTimeMins": 16,
+    "portion": "350 g",
+    "kitchenStation": "Indian Curry",
+    "spiceLevel": "Medium",
+    "description": "Bell peppers, cauliflower, baby corn, and green peas tossed in spiced onion-tomato masala with crushed coriander seeds and ghee.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "mains",
+        "subcategoryId": "indian-curries"
+      }
+    }
+  },
+  {
+    "id": "rest-main-07",
+    "sku": "MNS-207",
+    "name": "Kashmiri Rogan Josh",
+    "categoryId": "mains",
+    "category": "Main Course",
+    "price": 625,
+    "currency": "INR",
+    "dietary": "non-veg",
+    "dietaryTags": [
+      "non-veg"
+    ],
+    "available": true,
+    "prepTimeMins": 24,
+    "portion": "380 g",
+    "kitchenStation": "Indian Curry",
+    "spiceLevel": "Medium",
+    "description": "Slow-braised lamb shoulder cooked with Kashmiri red chilli, fennel, dry ginger, and aromatic whole garam masala.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "mains",
+        "subcategoryId": "indian-curries"
+      }
+    }
+  },
+  {
+    "id": "menu-main-03",
+    "sku": "MNS-203",
+    "name": "Thai Green Curry with Jasmine Rice",
+    "categoryId": "mains",
+    "category": "Main Course",
+    "price": 465,
+    "currency": "INR",
+    "dietary": "vegan",
+    "dietaryTags": [
+      "vegan"
+    ],
+    "available": true,
+    "prepTimeMins": 18,
+    "portion": "420 g",
+    "kitchenStation": "Wok",
+    "spiceLevel": "Medium",
+    "description": "Seasonal vegetables, bamboo shoots, and Thai basil simmered in house-made plant-based coconut green curry with steamed jasmine rice.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "mains",
+        "subcategoryId": "global-mains"
+      }
+    }
+  },
+  {
+    "id": "menu-main-04",
+    "sku": "MNS-204",
+    "name": "Grilled Herb Salmon Fillet",
+    "categoryId": "mains",
+    "category": "Main Course",
+    "price": 795,
+    "currency": "INR",
+    "dietary": "non-veg",
+    "dietaryTags": [
+      "non-veg"
+    ],
+    "available": false,
+    "prepTimeMins": 22,
+    "portion": "260 g",
+    "kitchenStation": "Grill",
+    "spiceLevel": "Mild",
+    "description": "Pan-roasted Atlantic salmon served with charred broccolini, baby potatoes, and lemon-caper emulsion.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "mains",
+        "subcategoryId": "global-mains"
+      }
+    }
+  },
+  {
+    "id": "rest-rd-01",
+    "sku": "RDL-251",
+    "name": "Slow-Simmered Dal Makhani",
+    "categoryId": "rice-dal",
+    "category": "Rice & Dal",
+    "price": 365,
+    "currency": "INR",
+    "dietary": "veg",
+    "dietaryTags": [
+      "veg"
+    ],
+    "available": true,
+    "prepTimeMins": 15,
+    "portion": "340 g",
+    "kitchenStation": "Indian Curry",
+    "spiceLevel": "Mild",
+    "description": "Whole black urad lentils simmered overnight with vine-ripened tomato puree, fenugreek, cream, and cultured butter.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "rice-dal",
+        "subcategoryId": "dal-dishes"
+      }
+    }
+  },
+  {
+    "id": "rest-rd-02",
+    "sku": "RDL-252",
+    "name": "Homestyle Yellow Dal Tadka",
+    "categoryId": "rice-dal",
+    "category": "Rice & Dal",
+    "price": 295,
+    "currency": "INR",
+    "dietary": "veg",
+    "dietaryTags": [
+      "veg"
+    ],
+    "available": true,
+    "prepTimeMins": 14,
+    "portion": "340 g",
+    "kitchenStation": "Indian Curry",
+    "spiceLevel": "Mild",
+    "description": "Toor and moong lentils finished with sizzling tempering of cumin, roasted garlic, green chilli, and desi ghee.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "rice-dal",
+        "subcategoryId": "dal-dishes"
+      }
+    }
+  },
+  {
+    "id": "rest-rd-03",
+    "sku": "RDL-253",
+    "name": "Steamed Aged Basmati Rice",
+    "categoryId": "rice-dal",
+    "category": "Rice & Dal",
+    "price": 195,
+    "currency": "INR",
+    "dietary": "vegan",
+    "dietaryTags": [
+      "vegan"
+    ],
+    "available": true,
+    "prepTimeMins": 10,
+    "portion": "280 g",
+    "kitchenStation": "Indian Curry",
+    "spiceLevel": "Mild",
+    "description": "Fluffy, aromatic long-grain aged basmati rice steamed to order without butter or ghee.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "rice-dal",
+        "subcategoryId": "rice-biryani"
+      }
+    }
+  },
+  {
+    "id": "rest-rd-04",
+    "sku": "RDL-254",
+    "name": "Cumin & Coriander Jeera Rice",
+    "categoryId": "rice-dal",
+    "category": "Rice & Dal",
+    "price": 235,
+    "currency": "INR",
+    "dietary": "veg",
+    "dietaryTags": [
+      "veg"
+    ],
+    "available": true,
+    "prepTimeMins": 12,
+    "portion": "300 g",
+    "kitchenStation": "Indian Curry",
+    "spiceLevel": "Mild",
+    "description": "Fragrant basmati rice tossed in clarified butter with crackling cumin seeds, bay leaf, and chopped coriander.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "rice-dal",
+        "subcategoryId": "rice-biryani"
+      }
+    }
+  },
+  {
+    "id": "menu-brd-02",
+    "sku": "BRD-302",
+    "name": "Subz Dum Biryani",
+    "categoryId": "rice-dal",
+    "category": "Rice & Dal",
+    "price": 445,
+    "currency": "INR",
+    "dietary": "veg",
+    "dietaryTags": [
+      "veg"
+    ],
+    "available": true,
+    "prepTimeMins": 20,
+    "portion": "450 g",
+    "kitchenStation": "Indian Curry",
+    "spiceLevel": "Medium",
+    "description": "Long-grain saffron basmati layered with spiced vegetables and caramelized onions, served with burani raita.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "rice-dal",
+        "subcategoryId": "rice-biryani"
+      }
+    }
+  },
+  {
+    "id": "rest-rd-05",
+    "sku": "RDL-255",
+    "name": "Awadhi Murgh Dum Biryani",
+    "categoryId": "rice-dal",
+    "category": "Rice & Dal",
+    "price": 525,
+    "currency": "INR",
+    "dietary": "non-veg",
+    "dietaryTags": [
+      "non-veg"
+    ],
+    "available": true,
+    "prepTimeMins": 22,
+    "portion": "480 g",
+    "kitchenStation": "Indian Curry",
+    "spiceLevel": "Medium",
+    "description": "Saffron-scented basmati rice slow-cooked on dum with spiced chicken morsels, mint, and crisp birista, served with raita.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "rice-dal",
+        "subcategoryId": "rice-biryani"
+      }
+    }
+  },
+  {
+    "id": "menu-main-01",
+    "sku": "MNS-201",
+    "name": "Dal Tadka & Jeera Rice Bowl",
+    "categoryId": "rice-dal",
+    "category": "Rice & Dal",
+    "price": 380,
+    "currency": "INR",
+    "dietary": "veg",
+    "dietaryTags": [
+      "veg"
+    ],
+    "available": true,
+    "prepTimeMins": 16,
+    "portion": "450 g",
+    "kitchenStation": "Indian Curry",
+    "spiceLevel": "Mild",
+    "description": "Slow-simmered yellow lentils tempered with cumin, garlic, and ghee, paired with fragrant basmati rice.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "rice-dal",
+        "subcategoryId": "rice-dal-combos"
+      }
+    }
+  },
+  {
+    "id": "rest-rd-06",
+    "sku": "RDL-256",
+    "name": "Dal Makhani & Jeera Rice Combo",
+    "categoryId": "rice-dal",
+    "category": "Rice & Dal",
+    "price": 425,
+    "currency": "INR",
+    "dietary": "veg",
+    "dietaryTags": [
+      "veg"
+    ],
+    "available": true,
+    "prepTimeMins": 16,
+    "portion": "460 g",
+    "kitchenStation": "Indian Curry",
+    "spiceLevel": "Mild",
+    "description": "Creamy charcoal-simmered dal makhani served alongside fragrant jeera basmati rice and pickled shallots.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "rice-dal",
+        "subcategoryId": "rice-dal-combos"
+      }
+    }
+  },
+  {
+    "id": "rest-brd-04",
+    "sku": "BRD-304",
+    "name": "Whole Wheat Tawa Chapati (2 pcs)",
+    "categoryId": "breads",
+    "category": "Breads",
+    "price": 65,
+    "currency": "INR",
+    "dietary": "vegan",
+    "dietaryTags": [
+      "vegan"
+    ],
+    "available": true,
+    "prepTimeMins": 6,
+    "portion": "2 pcs",
+    "kitchenStation": "Indian Kitchen",
+    "spiceLevel": "Mild",
+    "description": "Soft, puffed homestyle whole-wheat flatbreads cooked fresh on an iron griddle without ghee.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "breads",
+        "subcategoryId": "chapati-tandoori"
+      }
+    }
+  },
+  {
+    "id": "menu-brd-03",
+    "sku": "BRD-303",
+    "name": "Tandoori Roti (Whole Wheat)",
+    "categoryId": "breads",
+    "category": "Breads",
+    "price": 75,
+    "currency": "INR",
+    "dietary": "vegan",
+    "dietaryTags": [
+      "vegan"
+    ],
+    "available": true,
+    "prepTimeMins": 6,
+    "portion": "1 pc",
+    "kitchenStation": "Tandoor",
+    "spiceLevel": "Mild",
+    "description": "Crisp whole-wheat flatbread baked fresh in the tandoor without butter.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "breads",
+        "subcategoryId": "chapati-tandoori"
+      }
+    }
+  },
+  {
+    "id": "menu-brd-01",
+    "sku": "BRD-301",
+    "name": "Garlic & Coriander Naan",
+    "categoryId": "breads",
+    "category": "Breads",
+    "price": 115,
+    "currency": "INR",
+    "dietary": "veg",
+    "dietaryTags": [
+      "veg"
+    ],
+    "available": true,
+    "prepTimeMins": 8,
+    "portion": "1 pc",
+    "kitchenStation": "Tandoor",
+    "spiceLevel": "Mild",
+    "description": "Hand-stretched leavened flatbread baked in clay oven with roasted garlic, fresh coriander, and butter.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "breads",
+        "subcategoryId": "naan-paratha"
+      }
+    }
+  },
+  {
+    "id": "rest-brd-05",
+    "sku": "BRD-305",
+    "name": "Classic Butter Naan",
+    "categoryId": "breads",
+    "category": "Breads",
+    "price": 95,
+    "currency": "INR",
+    "dietary": "veg",
+    "dietaryTags": [
+      "veg"
+    ],
+    "available": true,
+    "prepTimeMins": 7,
+    "portion": "1 pc",
+    "kitchenStation": "Tandoor",
+    "spiceLevel": "Mild",
+    "description": "Pillow-soft leavened tandoor flatbread brushed generously with melted salted butter.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "breads",
+        "subcategoryId": "naan-paratha"
+      }
+    }
+  },
+  {
+    "id": "rest-brd-06",
+    "sku": "BRD-306",
+    "name": "Flaky Lachha Paratha",
+    "categoryId": "breads",
+    "category": "Breads",
+    "price": 110,
+    "currency": "INR",
+    "dietary": "veg",
+    "dietaryTags": [
+      "veg"
+    ],
+    "available": true,
+    "prepTimeMins": 8,
+    "portion": "1 pc",
+    "kitchenStation": "Tandoor",
+    "spiceLevel": "Mild",
+    "description": "Multi-layered whole-wheat spiral flatbread brushed with clarified butter and baked crisp in the clay oven.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "breads",
+        "subcategoryId": "naan-paratha"
+      }
+    }
+  },
+  {
+    "id": "rest-brd-07",
+    "sku": "BRD-307",
+    "name": "Tandoori Aloo & Ajwain Paratha",
+    "categoryId": "breads",
+    "category": "Breads",
+    "price": 145,
+    "currency": "INR",
+    "dietary": "veg",
+    "dietaryTags": [
+      "veg"
+    ],
+    "available": true,
+    "prepTimeMins": 10,
+    "portion": "1 pc",
+    "kitchenStation": "Tandoor",
+    "spiceLevel": "Mild",
+    "description": "Whole-wheat flatbread stuffed with spiced mashed potato, carom seeds, and fresh coriander, brushed with butter.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "breads",
+        "subcategoryId": "naan-paratha"
+      }
+    }
+  },
+  {
+    "id": "shared-brd-01",
+    "sku": "BRD-308",
+    "name": "Toasted Herb Garlic Bread",
+    "categoryId": "breads",
+    "category": "Breads",
+    "price": 185,
+    "currency": "INR",
+    "dietary": "veg",
+    "dietaryTags": [
+      "veg"
+    ],
+    "available": true,
+    "prepTimeMins": 8,
+    "portion": "4 slices",
+    "kitchenStation": "Bakery",
+    "spiceLevel": "Mild",
+    "description": "Crisp French baguette slices baked golden with roasted garlic butter, parsley, and dried oregano.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "breads",
+        "subcategoryId": "garlic-breads"
+      },
+      "cafe": {
+        "categoryId": "snacks-fries",
+        "subcategoryId": "small-bites"
+      }
+    }
+  },
+  {
+    "id": "shared-brd-02",
+    "sku": "BRD-309",
+    "name": "Mozzarella & Chilli Garlic Bread",
+    "categoryId": "breads",
+    "category": "Breads",
+    "price": 235,
+    "currency": "INR",
+    "dietary": "veg",
+    "dietaryTags": [
+      "veg"
+    ],
+    "available": true,
+    "prepTimeMins": 9,
+    "portion": "4 slices",
+    "kitchenStation": "Bakery",
+    "spiceLevel": "Medium",
+    "description": "Warm garlic baguette topped with melted mozzarella, crushed red chilli flakes, and sweet basil.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "breads",
+        "subcategoryId": "garlic-breads"
+      },
+      "cafe": {
+        "categoryId": "snacks-fries",
+        "subcategoryId": "small-bites"
+      }
+    }
+  },
+  {
+    "id": "rest-acc-01",
+    "sku": "ACC-351",
+    "name": "Roasted Masala Papad (2 pcs)",
+    "categoryId": "accompaniments",
+    "category": "Accompaniments",
+    "price": 95,
+    "currency": "INR",
+    "dietary": "vegan",
+    "dietaryTags": [
+      "vegan"
+    ],
+    "available": true,
+    "prepTimeMins": 5,
+    "portion": "2 pcs",
+    "kitchenStation": "Garde Manger",
+    "spiceLevel": "Medium",
+    "description": "Crisp fire-roasted urad papads topped with finely diced tomato, red onion, fresh coriander, and tangy chaat masala.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "accompaniments",
+        "subcategoryId": "papad-curd-raita"
+      }
+    }
+  },
+  {
+    "id": "rest-acc-02",
+    "sku": "ACC-352",
+    "name": "Fresh House-Set Curd (Dahi)",
+    "categoryId": "accompaniments",
+    "category": "Accompaniments",
+    "price": 95,
+    "currency": "INR",
+    "dietary": "veg",
+    "dietaryTags": [
+      "veg"
+    ],
+    "available": true,
+    "prepTimeMins": 3,
+    "portion": "180 g",
+    "kitchenStation": "Garde Manger",
+    "spiceLevel": "Mild",
+    "description": "Cool, creamy thick-set probiotic dairy yogurt served chilled in an earthen kulhad.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "accompaniments",
+        "subcategoryId": "papad-curd-raita"
+      }
+    }
+  },
+  {
+    "id": "rest-acc-03",
+    "sku": "ACC-353",
+    "name": "Roasted Cumin & Boondi Raita",
+    "categoryId": "accompaniments",
+    "category": "Accompaniments",
+    "price": 135,
+    "currency": "INR",
+    "dietary": "veg",
+    "dietaryTags": [
+      "veg"
+    ],
+    "available": true,
+    "prepTimeMins": 5,
+    "portion": "200 g",
+    "kitchenStation": "Garde Manger",
+    "spiceLevel": "Mild",
+    "description": "Whisked house yogurt folded with crisp gram-flour boondi, roasted cumin powder, black salt, and fresh mint.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "accompaniments",
+        "subcategoryId": "papad-curd-raita"
+      }
+    }
+  },
+  {
+    "id": "menu-bev-01",
+    "sku": "BEV-401",
+    "name": "Masala Chaas (Spiced Buttermilk)",
+    "categoryId": "accompaniments",
+    "category": "Accompaniments",
+    "price": 145,
+    "currency": "INR",
+    "dietary": "veg",
+    "dietaryTags": [
+      "veg"
+    ],
+    "available": true,
+    "prepTimeMins": 5,
+    "portion": "300 ml",
+    "kitchenStation": "Beverage Bar",
+    "spiceLevel": "Mild",
+    "description": "Chilled churned yogurt seasoned with roasted cumin, black salt, ginger, and fresh mint.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "accompaniments",
+        "subcategoryId": "chaas-lassi"
+      }
+    }
+  },
+  {
+    "id": "rest-acc-04",
+    "sku": "ACC-354",
+    "name": "Punjabi Sweet Lassi",
+    "categoryId": "accompaniments",
+    "category": "Accompaniments",
+    "price": 175,
+    "currency": "INR",
+    "dietary": "veg",
+    "dietaryTags": [
+      "veg"
+    ],
+    "available": true,
+    "prepTimeMins": 5,
+    "portion": "300 ml",
+    "kitchenStation": "Beverage Bar",
+    "spiceLevel": "Mild",
+    "description": "Chilled hand-churned sweet yogurt lassi lightly perfumed with green cardamom and garnished with slivered pistachios.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "accompaniments",
+        "subcategoryId": "chaas-lassi"
+      }
+    }
+  },
+  {
+    "id": "shared-drk-01",
+    "sku": "DRK-451",
+    "name": "Packaged Natural Mineral Water (1 L)",
+    "categoryId": "drinks",
+    "category": "Drinks",
+    "price": 60,
+    "currency": "INR",
+    "dietary": "vegan",
+    "dietaryTags": [
+      "vegan"
+    ],
+    "available": true,
+    "prepTimeMins": 2,
+    "portion": "1 L",
+    "kitchenStation": "Beverage Bar",
+    "spiceLevel": "Mild",
+    "description": "Sealed chilled natural mineral water bottle served at table temperature or chilled on request.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "drinks",
+        "subcategoryId": "water-aerated"
+      },
+      "cafe": {
+        "categoryId": "drinks",
+        "subcategoryId": "water-aerated"
+      }
+    }
+  },
+  {
+    "id": "shared-drk-02",
+    "sku": "DRK-452",
+    "name": "Pepsi (330 ml)",
+    "categoryId": "drinks",
+    "category": "Drinks",
+    "price": 85,
+    "currency": "INR",
+    "dietary": "vegan",
+    "dietaryTags": [
+      "vegan"
+    ],
+    "available": true,
+    "prepTimeMins": 2,
+    "portion": "330 ml",
+    "kitchenStation": "Beverage Bar",
+    "spiceLevel": "Mild",
+    "description": "Chilled carbonated Pepsi cola served in a tall glass with ice and a fresh lime wedge.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "drinks",
+        "subcategoryId": "water-aerated"
+      },
+      "cafe": {
+        "categoryId": "drinks",
+        "subcategoryId": "water-aerated"
+      }
+    }
+  },
+  {
+    "id": "shared-drk-03",
+    "sku": "DRK-453",
+    "name": "Coca-Cola (330 ml)",
+    "categoryId": "drinks",
+    "category": "Drinks",
+    "price": 85,
+    "currency": "INR",
+    "dietary": "vegan",
+    "dietaryTags": [
+      "vegan"
+    ],
+    "available": true,
+    "prepTimeMins": 2,
+    "portion": "330 ml",
+    "kitchenStation": "Beverage Bar",
+    "spiceLevel": "Mild",
+    "description": "Classic chilled Coca-Cola served over ice cubes with a slice of lemon.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "drinks",
+        "subcategoryId": "water-aerated"
+      },
+      "cafe": {
+        "categoryId": "drinks",
+        "subcategoryId": "water-aerated"
+      }
+    }
+  },
+  {
+    "id": "shared-drk-04",
+    "sku": "DRK-454",
+    "name": "Thums Up (330 ml)",
+    "categoryId": "drinks",
+    "category": "Drinks",
+    "price": 85,
+    "currency": "INR",
+    "dietary": "vegan",
+    "dietaryTags": [
+      "vegan"
+    ],
+    "available": true,
+    "prepTimeMins": 2,
+    "portion": "330 ml",
+    "kitchenStation": "Beverage Bar",
+    "spiceLevel": "Mild",
+    "description": "Bold, fizzy spiced Indian cola served chilled over ice.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "drinks",
+        "subcategoryId": "water-aerated"
+      },
+      "cafe": {
+        "categoryId": "drinks",
+        "subcategoryId": "water-aerated"
+      }
+    }
+  },
+  {
+    "id": "menu-des-01",
+    "sku": "DES-601",
+    "name": "Saffron Pistachio Rasmalai",
+    "categoryId": "desserts",
+    "category": "Desserts",
+    "price": 245,
+    "currency": "INR",
+    "dietary": "veg",
+    "dietaryTags": [
+      "veg"
+    ],
+    "available": true,
+    "prepTimeMins": 6,
+    "portion": "2 pcs",
+    "kitchenStation": "Pastry",
+    "spiceLevel": "Mild",
+    "description": "Delicate poached paneer dumplings soaked in cardamom-saffron reduced milk and slivered pistachios.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "desserts",
+        "subcategoryId": "indian-sweets"
+      }
+    }
+  },
+  {
+    "id": "rest-des-04",
+    "sku": "DES-604",
+    "name": "Warm Khoya Gulab Jamun (2 pcs)",
+    "categoryId": "desserts",
+    "category": "Desserts",
+    "price": 195,
+    "currency": "INR",
+    "dietary": "veg",
+    "dietaryTags": [
+      "veg"
+    ],
+    "available": true,
+    "prepTimeMins": 6,
+    "portion": "2 pcs",
+    "kitchenStation": "Pastry",
+    "spiceLevel": "Mild",
+    "description": "Golden-fried milk-solid dumplings steeped in warm rosewater and green cardamom sugar syrup.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "desserts",
+        "subcategoryId": "indian-sweets"
+      }
+    }
+  },
+  {
+    "id": "menu-des-02",
+    "sku": "DES-602",
+    "name": "Dark Chocolate Hazelnut Tart",
+    "categoryId": "desserts",
+    "category": "Desserts",
+    "price": 295,
+    "currency": "INR",
+    "dietary": "vegan",
+    "dietaryTags": [
+      "vegan"
+    ],
+    "available": true,
+    "prepTimeMins": 5,
+    "portion": "1 slice",
+    "kitchenStation": "Pastry",
+    "spiceLevel": "Mild",
+    "description": "Rich 70% single-estate dark chocolate and coconut cream ganache in roasted hazelnut crust finished with sea salt.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "desserts",
+        "subcategoryId": "patisserie"
+      },
+      "cafe": {
+        "categoryId": "desserts",
+        "subcategoryId": "tarts-cheesecakes"
+      }
+    }
+  },
+  {
+    "id": "menu-des-03",
+    "sku": "DES-603",
+    "name": "Seasonal Mango Baked Cheesecake",
+    "categoryId": "desserts",
+    "category": "Desserts",
+    "price": 325,
+    "currency": "INR",
+    "dietary": "veg",
+    "dietaryTags": [
+      "veg"
+    ],
+    "available": false,
+    "prepTimeMins": 6,
+    "portion": "1 slice",
+    "kitchenStation": "Pastry",
+    "spiceLevel": "Mild",
+    "description": "Creamy Philadelphia-style cheesecake topped with Ratnagiri Alphonso mango compote.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "desserts",
+        "subcategoryId": "patisserie"
+      },
+      "cafe": {
+        "categoryId": "desserts",
+        "subcategoryId": "tarts-cheesecakes"
+      }
+    }
+  },
+  {
+    "id": "shared-drk-05",
+    "sku": "DRK-455",
+    "name": "Virgin Mint & Lime Mojito",
+    "categoryId": "drinks",
+    "category": "Drinks",
+    "price": 215,
+    "currency": "INR",
+    "dietary": "vegan",
+    "dietaryTags": [
+      "vegan"
+    ],
+    "available": true,
+    "prepTimeMins": 5,
+    "portion": "320 ml",
+    "kitchenStation": "Beverage Bar",
+    "spiceLevel": "Mild",
+    "description": "Muddled fresh garden mint, pressed Gondhoraj lime juice, raw cane sugar, and chilled club soda over crushed ice.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "drinks",
+        "subcategoryId": "mocktails"
+      },
+      "cafe": {
+        "categoryId": "drinks",
+        "subcategoryId": "mocktails-coolers"
+      }
+    }
+  },
+  {
+    "id": "rest-drk-01",
+    "sku": "DRK-456",
+    "name": "Passionfruit & Ginger Sparkler",
+    "categoryId": "drinks",
+    "category": "Drinks",
+    "price": 235,
+    "currency": "INR",
+    "dietary": "vegan",
+    "dietaryTags": [
+      "vegan"
+    ],
+    "available": true,
+    "prepTimeMins": 5,
+    "portion": "320 ml",
+    "kitchenStation": "Beverage Bar",
+    "spiceLevel": "Mild",
+    "description": "Tangy passionfruit pulp shaken with fresh pressed ginger juice, lime, and sparkling soda over ice.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "drinks",
+        "subcategoryId": "mocktails"
+      }
+    }
+  },
+  {
+    "id": "rest-drk-02",
+    "sku": "DRK-457",
+    "name": "Jamun Kala Khatta Fizz",
+    "categoryId": "drinks",
+    "category": "Drinks",
+    "price": 225,
+    "currency": "INR",
+    "dietary": "vegan",
+    "dietaryTags": [
+      "vegan"
+    ],
+    "available": false,
+    "prepTimeMins": 5,
+    "portion": "300 ml",
+    "kitchenStation": "Beverage Bar",
+    "spiceLevel": "Mild",
+    "description": "Spiced Indian black plum reduction layered with roasted cumin, black salt, fresh lime, and sparkling water.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "drinks",
+        "subcategoryId": "mocktails"
+      }
+    }
+  },
+  {
+    "id": "menu-bev-02",
+    "sku": "BEV-402",
+    "name": "Fresh Kokum & Mint Cooler",
+    "categoryId": "drinks",
+    "category": "Drinks",
+    "price": 185,
+    "currency": "INR",
+    "dietary": "vegan",
+    "dietaryTags": [
+      "vegan"
+    ],
+    "available": true,
+    "prepTimeMins": 5,
+    "portion": "320 ml",
+    "kitchenStation": "Beverage Bar",
+    "spiceLevel": "Mild",
+    "description": "Coastal kokum reduction shaken with crushed mint, lime, and sparkling soda over ice.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "drinks",
+        "subcategoryId": "coolers"
+      },
+      "cafe": {
+        "categoryId": "drinks",
+        "subcategoryId": "mocktails-coolers"
+      }
+    }
+  },
+  {
+    "id": "rest-drk-03",
+    "sku": "DRK-458",
+    "name": "Old-Style Masala Nimbu Shikanji",
+    "categoryId": "drinks",
+    "category": "Drinks",
+    "price": 155,
+    "currency": "INR",
+    "dietary": "vegan",
+    "dietaryTags": [
+      "vegan"
+    ],
+    "available": true,
+    "prepTimeMins": 4,
+    "portion": "320 ml",
+    "kitchenStation": "Beverage Bar",
+    "spiceLevel": "Mild",
+    "description": "Freshly squeezed lime juice balanced with roasted cumin, black salt, crushed mint, and chilled water.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "drinks",
+        "subcategoryId": "coolers"
+      }
+    }
+  },
+  {
+    "id": "cafe-piz-01",
+    "sku": "PIZ-701",
+    "name": "Classic Margherita (10\")",
+    "categoryId": "pizza",
+    "category": "Pizza",
+    "price": 425,
+    "currency": "INR",
+    "dietary": "veg",
+    "dietaryTags": [
+      "veg"
+    ],
+    "available": true,
+    "prepTimeMins": 15,
+    "portion": "10 inch (6 slices)",
+    "kitchenStation": "Pizza Deck",
+    "spiceLevel": "Mild",
+    "description": "Hand-stretched sourdough crust baked with San Marzano tomato sauce, fresh mozzarella, extra-virgin olive oil, and basil.",
+    "menuMemberships": {
+      "cafe": {
+        "categoryId": "pizza",
+        "subcategoryId": "veg-pizzas"
+      }
+    }
+  },
+  {
+    "id": "cafe-piz-02",
+    "sku": "PIZ-702",
+    "name": "Charred Mushroom & Caramelized Onion Pizza (10\")",
+    "categoryId": "pizza",
+    "category": "Pizza",
+    "price": 495,
+    "currency": "INR",
+    "dietary": "veg",
+    "dietaryTags": [
+      "veg"
+    ],
+    "available": true,
+    "prepTimeMins": 16,
+    "portion": "10 inch (6 slices)",
+    "kitchenStation": "Pizza Deck",
+    "spiceLevel": "Mild",
+    "description": "Thin crust topped with roasted button and cremini mushrooms, sweet caramelized onions, fresh thyme, and mozzarella.",
+    "menuMemberships": {
+      "cafe": {
+        "categoryId": "pizza",
+        "subcategoryId": "veg-pizzas"
+      }
+    }
+  },
+  {
+    "id": "cafe-piz-03",
+    "sku": "PIZ-703",
+    "name": "Smoked Paneer & Jalapeno Pizza (10\")",
+    "categoryId": "pizza",
+    "category": "Pizza",
+    "price": 485,
+    "currency": "INR",
+    "dietary": "veg",
+    "dietaryTags": [
+      "veg"
+    ],
+    "available": true,
+    "prepTimeMins": 16,
+    "portion": "10 inch (6 slices)",
+    "kitchenStation": "Pizza Deck",
+    "spiceLevel": "Medium",
+    "description": "Tandoor-charred paneer cubes, pickled green jalapenos, red paprika, and spiced tomato sauce with melted mozzarella.",
+    "menuMemberships": {
+      "cafe": {
+        "categoryId": "pizza",
+        "subcategoryId": "veg-pizzas"
+      }
+    }
+  },
+  {
+    "id": "cafe-piz-04",
+    "sku": "PIZ-704",
+    "name": "Peri-Peri Roast Chicken Pizza (10\")",
+    "categoryId": "pizza",
+    "category": "Pizza",
+    "price": 545,
+    "currency": "INR",
+    "dietary": "non-veg",
+    "dietaryTags": [
+      "non-veg"
+    ],
+    "available": true,
+    "prepTimeMins": 17,
+    "portion": "10 inch (6 slices)",
+    "kitchenStation": "Pizza Deck",
+    "spiceLevel": "Medium",
+    "description": "Char-grilled peri-peri chicken strips, roasted bell peppers, red onion rings, and aged mozzarella on crisp crust.",
+    "menuMemberships": {
+      "cafe": {
+        "categoryId": "pizza",
+        "subcategoryId": "non-veg-pizzas"
+      }
+    }
+  },
+  {
+    "id": "cafe-pas-01",
+    "sku": "PAS-721",
+    "name": "Penne Arrabbiata",
+    "categoryId": "pasta",
+    "category": "Pasta",
+    "price": 365,
+    "currency": "INR",
+    "dietary": "vegan",
+    "dietaryTags": [
+      "vegan"
+    ],
+    "available": true,
+    "prepTimeMins": 14,
+    "portion": "330 g",
+    "kitchenStation": "Hot Kitchen",
+    "spiceLevel": "Medium",
+    "description": "Durum-wheat penne tossed in spicy slow-simmered tomato, garlic, and red chilli sauce finished with olive oil and basil.",
+    "menuMemberships": {
+      "cafe": {
+        "categoryId": "pasta",
+        "subcategoryId": "tomato-herb-pasta"
+      }
+    }
+  },
+  {
+    "id": "cafe-pas-02",
+    "sku": "PAS-722",
+    "name": "Spaghetti Aglio e Olio with Olives",
+    "categoryId": "pasta",
+    "category": "Pasta",
+    "price": 355,
+    "currency": "INR",
+    "dietary": "vegan",
+    "dietaryTags": [
+      "vegan"
+    ],
+    "available": true,
+    "prepTimeMins": 13,
+    "portion": "310 g",
+    "kitchenStation": "Hot Kitchen",
+    "spiceLevel": "Medium",
+    "description": "Al-dente spaghetti emulsified with toasted garlic, crushed red chilli, kalamata olives, and Italian parsley.",
+    "menuMemberships": {
+      "cafe": {
+        "categoryId": "pasta",
+        "subcategoryId": "tomato-herb-pasta"
+      }
+    }
+  },
+  {
+    "id": "cafe-pas-03",
+    "sku": "PAS-723",
+    "name": "Wild Mushroom & Parmesan Alfredo Fusilli",
+    "categoryId": "pasta",
+    "category": "Pasta",
+    "price": 425,
+    "currency": "INR",
+    "dietary": "veg",
+    "dietaryTags": [
+      "veg"
+    ],
+    "available": true,
+    "prepTimeMins": 15,
+    "portion": "340 g",
+    "kitchenStation": "Hot Kitchen",
+    "spiceLevel": "Mild",
+    "description": "Spiral fusilli coated in velvety cream and aged parmesan sauce with sauteed mushrooms and cracked black pepper.",
+    "menuMemberships": {
+      "cafe": {
+        "categoryId": "pasta",
+        "subcategoryId": "creamy-pasta"
+      }
+    }
+  },
+  {
+    "id": "cafe-pas-04",
+    "sku": "PAS-724",
+    "name": "Smoked Chicken Pink Sauce Rigatoni",
+    "categoryId": "pasta",
+    "category": "Pasta",
+    "price": 465,
+    "currency": "INR",
+    "dietary": "non-veg",
+    "dietaryTags": [
+      "non-veg"
+    ],
+    "available": false,
+    "prepTimeMins": 16,
+    "portion": "350 g",
+    "kitchenStation": "Hot Kitchen",
+    "spiceLevel": "Mild",
+    "description": "Rigatoni pasta folded into creamy tomato-herb rose sauce with smoked chicken breast and roasted garlic.",
+    "menuMemberships": {
+      "cafe": {
+        "categoryId": "pasta",
+        "subcategoryId": "creamy-pasta"
+      }
+    }
+  },
+  {
+    "id": "cafe-brg-01",
+    "sku": "BRG-741",
+    "name": "Crispy Herb Aloo & Cheddar Burger",
+    "categoryId": "burgers",
+    "category": "Burgers",
+    "price": 275,
+    "currency": "INR",
+    "dietary": "veg",
+    "dietaryTags": [
+      "veg"
+    ],
+    "available": true,
+    "prepTimeMins": 14,
+    "portion": "1 burger + slaw",
+    "kitchenStation": "Grill",
+    "spiceLevel": "Mild",
+    "description": "Crisp spiced potato-herb patty, melted cheddar, pickled gherkins, iceberg lettuce, and burger sauce in a toasted brioche bun.",
+    "menuMemberships": {
+      "cafe": {
+        "categoryId": "burgers",
+        "subcategoryId": "veg-burgers"
+      }
+    }
+  },
+  {
+    "id": "cafe-brg-02",
+    "sku": "BRG-742",
+    "name": "Smoky Black Bean & Avocado Burger",
+    "categoryId": "burgers",
+    "category": "Burgers",
+    "price": 325,
+    "currency": "INR",
+    "dietary": "vegan",
+    "dietaryTags": [
+      "vegan"
+    ],
+    "available": true,
+    "prepTimeMins": 15,
+    "portion": "1 burger + slaw",
+    "kitchenStation": "Grill",
+    "spiceLevel": "Medium",
+    "description": "Char-grilled black bean and corn patty with smashed Hass avocado, tomato salsa, and rocket in a sesame vegan bun.",
+    "menuMemberships": {
+      "cafe": {
+        "categoryId": "burgers",
+        "subcategoryId": "veg-burgers"
+      }
+    }
+  },
+  {
+    "id": "cafe-brg-03",
+    "sku": "BRG-743",
+    "name": "Southern Crispy Fried Chicken Burger",
+    "categoryId": "burgers",
+    "category": "Burgers",
+    "price": 365,
+    "currency": "INR",
+    "dietary": "non-veg",
+    "dietaryTags": [
+      "non-veg"
+    ],
+    "available": true,
+    "prepTimeMins": 16,
+    "portion": "1 burger + slaw",
+    "kitchenStation": "Grill",
+    "spiceLevel": "Medium",
+    "description": "Buttermilk-brined crispy chicken thigh with sriracha mayo, crunchy cabbage slaw, and cheddar in a butter brioche bun.",
+    "menuMemberships": {
+      "cafe": {
+        "categoryId": "burgers",
+        "subcategoryId": "chicken-burgers"
+      }
+    }
+  },
+  {
+    "id": "cafe-brg-04",
+    "sku": "BRG-744",
+    "name": "Char-Grilled Peri-Peri Chicken Burger",
+    "categoryId": "burgers",
+    "category": "Burgers",
+    "price": 355,
+    "currency": "INR",
+    "dietary": "non-veg",
+    "dietaryTags": [
+      "non-veg"
+    ],
+    "available": true,
+    "prepTimeMins": 16,
+    "portion": "1 burger + slaw",
+    "kitchenStation": "Grill",
+    "spiceLevel": "Hot",
+    "description": "Flame-grilled chicken breast glazed in house peri-peri marinade with caramelized onions, lettuce, and garlic aioli.",
+    "menuMemberships": {
+      "cafe": {
+        "categoryId": "burgers",
+        "subcategoryId": "chicken-burgers"
+      }
+    }
+  },
+  {
+    "id": "menu-caf-02",
+    "sku": "CAF-502",
+    "name": "Smoked Chicken & Pesto Focaccia",
+    "categoryId": "sandwiches",
+    "category": "Sandwiches",
+    "price": 335,
+    "currency": "INR",
+    "dietary": "non-veg",
+    "dietaryTags": [
+      "non-veg"
+    ],
+    "available": true,
+    "prepTimeMins": 10,
+    "portion": "1 sandwich",
+    "kitchenStation": "Cafe Bar",
+    "spiceLevel": "Mild",
+    "description": "Toasted rosemary focaccia layered with smoked chicken breast, basil pesto, rocket, and mozzarella.",
+    "menuMemberships": {
+      "cafe": {
+        "categoryId": "sandwiches",
+        "subcategoryId": "focaccia-sourdough"
+      }
+    }
+  },
+  {
+    "id": "menu-caf-03",
+    "sku": "CAF-503",
+    "name": "Avocado & Chilli Toast",
+    "categoryId": "sandwiches",
+    "category": "Sandwiches",
+    "price": 310,
+    "currency": "INR",
+    "dietary": "vegan",
+    "dietaryTags": [
+      "vegan"
+    ],
+    "available": true,
+    "prepTimeMins": 8,
+    "portion": "2 slices",
+    "kitchenStation": "Cafe Bar",
+    "spiceLevel": "Mild",
+    "description": "Country sourdough topped with smashed Hass avocado, pickled shallots, toasted seeds, and chilli oil.",
+    "menuMemberships": {
+      "cafe": {
+        "categoryId": "sandwiches",
+        "subcategoryId": "focaccia-sourdough"
+      }
+    }
+  },
+  {
+    "id": "cafe-snd-01",
+    "sku": "SND-761",
+    "name": "Bombay Masala Grilled Cheese Sandwich",
+    "categoryId": "sandwiches",
+    "category": "Sandwiches",
+    "price": 245,
+    "currency": "INR",
+    "dietary": "veg",
+    "dietaryTags": [
+      "veg"
+    ],
+    "available": true,
+    "prepTimeMins": 9,
+    "portion": "2 halves",
+    "kitchenStation": "Cafe Bar",
+    "spiceLevel": "Medium",
+    "description": "Buttered multigrain bread grilled golden with spiced potato mash, mint-coriander chutney, bell pepper, and aged cheddar.",
+    "menuMemberships": {
+      "cafe": {
+        "categoryId": "sandwiches",
+        "subcategoryId": "grilled-club"
+      }
+    }
+  },
+  {
+    "id": "cafe-snd-02",
+    "sku": "SND-762",
+    "name": "Classic Three-Tier Chicken Club",
+    "categoryId": "sandwiches",
+    "category": "Sandwiches",
+    "price": 365,
+    "currency": "INR",
+    "dietary": "non-veg",
+    "dietaryTags": [
+      "non-veg"
+    ],
+    "available": true,
+    "prepTimeMins": 12,
+    "portion": "4 quarters",
+    "kitchenStation": "Cafe Bar",
+    "spiceLevel": "Mild",
+    "description": "Double-decker toasted Pullman bread stacked with roast chicken, fried egg, crisp lettuce, tomato, and black pepper mayo.",
+    "menuMemberships": {
+      "cafe": {
+        "categoryId": "sandwiches",
+        "subcategoryId": "grilled-club"
+      }
+    }
+  },
+  {
+    "id": "cafe-snk-01",
+    "sku": "SNK-781",
+    "name": "Classic Sea-Salt Skin-On Fries",
+    "categoryId": "snacks-fries",
+    "category": "Snacks & Fries",
+    "price": 195,
+    "currency": "INR",
+    "dietary": "vegan",
+    "dietaryTags": [
+      "vegan"
+    ],
+    "available": true,
+    "prepTimeMins": 8,
+    "portion": "200 g",
+    "kitchenStation": "Hot Kitchen",
+    "spiceLevel": "Mild",
+    "description": "Crisp golden hand-cut potato fries tossed in flaky sea salt and served with house tomato ketchup.",
+    "menuMemberships": {
+      "cafe": {
+        "categoryId": "snacks-fries",
+        "subcategoryId": "fries-sides"
+      }
+    }
+  },
+  {
+    "id": "cafe-snk-02",
+    "sku": "SNK-782",
+    "name": "Truffle & Parmesan Loaded Fries",
+    "categoryId": "snacks-fries",
+    "category": "Snacks & Fries",
+    "price": 265,
+    "currency": "INR",
+    "dietary": "veg",
+    "dietaryTags": [
+      "veg"
+    ],
+    "available": true,
+    "prepTimeMins": 9,
+    "portion": "220 g",
+    "kitchenStation": "Hot Kitchen",
+    "spiceLevel": "Mild",
+    "description": "Crisp skin-on potato fries drizzled with white truffle oil, finely grated parmesan, and chopped flat-leaf parsley.",
+    "menuMemberships": {
+      "cafe": {
+        "categoryId": "snacks-fries",
+        "subcategoryId": "fries-sides"
+      }
+    }
+  },
+  {
+    "id": "cafe-snk-03",
+    "sku": "SNK-783",
+    "name": "Peri-Peri Spiced Masala Fries",
+    "categoryId": "snacks-fries",
+    "category": "Snacks & Fries",
+    "price": 215,
+    "currency": "INR",
+    "dietary": "vegan",
+    "dietaryTags": [
+      "vegan"
+    ],
+    "available": true,
+    "prepTimeMins": 8,
+    "portion": "210 g",
+    "kitchenStation": "Hot Kitchen",
+    "spiceLevel": "Hot",
+    "description": "Crunchy potato fries dusted in smoky house peri-peri spice blend with tangy chilli-garlic dip.",
+    "menuMemberships": {
+      "cafe": {
+        "categoryId": "snacks-fries",
+        "subcategoryId": "fries-sides"
+      }
+    }
+  },
+  {
+    "id": "menu-caf-01",
+    "sku": "CAF-501",
+    "name": "Butter Croissant",
+    "categoryId": "bakery",
+    "category": "Bakery",
+    "price": 195,
+    "currency": "INR",
+    "dietary": "veg",
+    "dietaryTags": [
+      "veg"
+    ],
+    "available": true,
+    "prepTimeMins": 5,
+    "portion": "1 pc",
+    "kitchenStation": "Bakery",
+    "spiceLevel": "Mild",
+    "description": "Flaky laminated French-butter pastry baked golden each morning, served warm.",
+    "menuMemberships": {
+      "cafe": {
+        "categoryId": "bakery",
+        "subcategoryId": "viennoiserie"
+      }
+    }
+  },
+  {
+    "id": "cafe-bak-01",
+    "sku": "BAK-801",
+    "name": "Pain au Chocolat",
+    "categoryId": "bakery",
+    "category": "Bakery",
+    "price": 225,
+    "currency": "INR",
+    "dietary": "veg",
+    "dietaryTags": [
+      "veg"
+    ],
+    "available": true,
+    "prepTimeMins": 5,
+    "portion": "1 pc",
+    "kitchenStation": "Bakery",
+    "spiceLevel": "Mild",
+    "description": "Crisp butter-laminated pastry folded around two batons of 55% Belgian dark chocolate.",
+    "menuMemberships": {
+      "cafe": {
+        "categoryId": "bakery",
+        "subcategoryId": "viennoiserie"
+      }
+    }
+  },
+  {
+    "id": "cafe-bak-02",
+    "sku": "BAK-802",
+    "name": "Cinnamon & Cardamom Brioche Knot",
+    "categoryId": "bakery",
+    "category": "Bakery",
+    "price": 185,
+    "currency": "INR",
+    "dietary": "veg",
+    "dietaryTags": [
+      "veg"
+    ],
+    "available": true,
+    "prepTimeMins": 5,
+    "portion": "1 pc",
+    "kitchenStation": "Bakery",
+    "spiceLevel": "Mild",
+    "description": "Soft hand-twisted brioche swirled with Ceylon cinnamon sugar, butter, and freshly crushed green cardamom.",
+    "menuMemberships": {
+      "cafe": {
+        "categoryId": "bakery",
+        "subcategoryId": "viennoiserie"
+      }
+    }
+  },
+  {
+    "id": "cafe-bak-03",
+    "sku": "BAK-803",
+    "name": "Blueberry & Roasted Almond Muffin",
+    "categoryId": "bakery",
+    "category": "Bakery",
+    "price": 175,
+    "currency": "INR",
+    "dietary": "veg",
+    "dietaryTags": [
+      "veg"
+    ],
+    "available": true,
+    "prepTimeMins": 4,
+    "portion": "1 muffin",
+    "kitchenStation": "Bakery",
+    "spiceLevel": "Mild",
+    "description": "Tender buttermilk bakery muffin studded with wild blueberries and topped with toasted flaked almonds.",
+    "menuMemberships": {
+      "cafe": {
+        "categoryId": "bakery",
+        "subcategoryId": "muffins-loaves"
+      }
+    }
+  },
+  {
+    "id": "cafe-bak-04",
+    "sku": "BAK-804",
+    "name": "Banana & Roasted Walnut Tea Cake",
+    "categoryId": "bakery",
+    "category": "Bakery",
+    "price": 185,
+    "currency": "INR",
+    "dietary": "vegan",
+    "dietaryTags": [
+      "vegan"
+    ],
+    "available": false,
+    "prepTimeMins": 4,
+    "portion": "1 thick slice",
+    "kitchenStation": "Bakery",
+    "spiceLevel": "Mild",
+    "description": "Moist plant-based ripe banana loaf baked with muscovado sugar, cinnamon, and toasted Kashmiri walnuts.",
+    "menuMemberships": {
+      "cafe": {
+        "categoryId": "bakery",
+        "subcategoryId": "muffins-loaves"
+      }
+    }
+  },
+  {
+    "id": "cafe-des-01",
+    "sku": "DES-605",
+    "name": "Classic Espresso Tiramisu",
+    "categoryId": "desserts",
+    "category": "Desserts",
+    "price": 345,
+    "currency": "INR",
+    "dietary": "veg",
+    "dietaryTags": [
+      "veg"
+    ],
+    "available": true,
+    "prepTimeMins": 5,
+    "portion": "180 g",
+    "kitchenStation": "Pastry",
+    "spiceLevel": "Mild",
+    "description": "Eggless espresso-soaked savoiardi biscuits layered with whipped mascarpone mousse and dusted with Dutch-process cocoa.",
+    "menuMemberships": {
+      "cafe": {
+        "categoryId": "desserts",
+        "subcategoryId": "cafe-patisserie"
+      }
+    }
+  },
+  {
+    "id": "cafe-des-02",
+    "sku": "DES-606",
+    "name": "Warm Belgian Dark Chocolate Brownie",
+    "categoryId": "desserts",
+    "category": "Desserts",
+    "price": 255,
+    "currency": "INR",
+    "dietary": "veg",
+    "dietaryTags": [
+      "veg"
+    ],
+    "available": true,
+    "prepTimeMins": 6,
+    "portion": "120 g",
+    "kitchenStation": "Pastry",
+    "spiceLevel": "Mild",
+    "description": "Fudgy single-origin dark chocolate brownie baked with cultured butter and finished with roasted cocoa nibs.",
+    "menuMemberships": {
+      "cafe": {
+        "categoryId": "desserts",
+        "subcategoryId": "cafe-patisserie"
+      }
+    }
+  },
+  {
+    "id": "rest-des-05",
+    "sku": "DES-607",
+    "name": "Kesar Pista Matka Kulfi",
+    "categoryId": "desserts",
+    "category": "Desserts",
+    "price": 215,
+    "currency": "INR",
+    "dietary": "veg",
+    "dietaryTags": [
+      "veg"
+    ],
+    "available": true,
+    "prepTimeMins": 5,
+    "portion": "150 g",
+    "kitchenStation": "Pastry",
+    "spiceLevel": "Mild",
+    "description": "Slow-reduced saffron and green cardamom milk kulfi set in an earthen matka pot and finished with roasted pistachios.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "desserts",
+        "subcategoryId": "indian-sweets"
+      }
+    }
+  },
+  {
+    "id": "rest-des-06",
+    "sku": "DES-608",
+    "name": "Tender Coconut & Jaggery Elaneer Payasam",
+    "categoryId": "desserts",
+    "category": "Desserts",
+    "price": 235,
+    "currency": "INR",
+    "dietary": "vegan",
+    "dietaryTags": [
+      "vegan"
+    ],
+    "available": true,
+    "prepTimeMins": 6,
+    "portion": "200 ml",
+    "kitchenStation": "Pastry",
+    "spiceLevel": "Mild",
+    "description": "Chilled South Indian coconut milk pudding delicately sweetened with palm jaggery, roasted cashews, and green cardamom.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "desserts",
+        "subcategoryId": "indian-sweets"
+      }
+    }
+  },
+  {
+    "id": "shared-des-01",
+    "sku": "DES-609",
+    "name": "Burnt Basque Cheesecake",
+    "categoryId": "desserts",
+    "category": "Desserts",
+    "price": 355,
+    "currency": "INR",
+    "dietary": "veg",
+    "dietaryTags": [
+      "veg"
+    ],
+    "available": true,
+    "prepTimeMins": 5,
+    "portion": "1 slice",
+    "kitchenStation": "Pastry",
+    "spiceLevel": "Mild",
+    "description": "Caramelized-crust San Sebastian-style eggless baked cream-cheese cake with a velvety custard-soft center.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "desserts",
+        "subcategoryId": "patisserie"
+      },
+      "cafe": {
+        "categoryId": "desserts",
+        "subcategoryId": "tarts-cheesecakes"
+      }
+    }
+  },
+  {
+    "id": "shared-des-02",
+    "sku": "DES-610",
+    "name": "Salted Caramel & Roasted Pecan Tart",
+    "categoryId": "desserts",
+    "category": "Desserts",
+    "price": 315,
+    "currency": "INR",
+    "dietary": "veg",
+    "dietaryTags": [
+      "veg"
+    ],
+    "available": true,
+    "prepTimeMins": 5,
+    "portion": "1 tart",
+    "kitchenStation": "Pastry",
+    "spiceLevel": "Mild",
+    "description": "Crisp butter-pastry shell filled with sea-salted caramel, toasted pecans, and dark chocolate drizzle.",
+    "menuMemberships": {
+      "restaurant": {
+        "categoryId": "desserts",
+        "subcategoryId": "patisserie"
+      },
+      "cafe": {
+        "categoryId": "desserts",
+        "subcategoryId": "cafe-patisserie"
+      }
+    }
+  },
+  {
+    "id": "cafe-des-03",
+    "sku": "DES-611",
+    "name": "Zesty Lemon & Raspberry Tart",
+    "categoryId": "desserts",
+    "category": "Desserts",
+    "price": 285,
+    "currency": "INR",
+    "dietary": "vegan",
+    "dietaryTags": [
+      "vegan"
+    ],
+    "available": true,
+    "prepTimeMins": 5,
+    "portion": "1 tart",
+    "kitchenStation": "Pastry",
+    "spiceLevel": "Mild",
+    "description": "Plant-based almond shortcrust tartlet filled with tangy Amalfi lemon curd and fresh raspberry compote.",
+    "menuMemberships": {
+      "cafe": {
+        "categoryId": "desserts",
+        "subcategoryId": "tarts-cheesecakes"
+      }
+    }
+  },
+  {
+    "id": "cafe-des-04",
+    "sku": "DES-612",
+    "name": "Cardamom & Pistachio Tres Leches",
+    "categoryId": "desserts",
+    "category": "Desserts",
+    "price": 325,
+    "currency": "INR",
+    "dietary": "veg",
+    "dietaryTags": [
+      "veg"
+    ],
+    "available": true,
+    "prepTimeMins": 5,
+    "portion": "190 g",
+    "kitchenStation": "Pastry",
+    "spiceLevel": "Mild",
+    "description": "Eggless vanilla sponge soaked in cardamom-infused three-milk blend, topped with lightly whipped cream and crushed pistachios.",
+    "menuMemberships": {
+      "cafe": {
+        "categoryId": "desserts",
+        "subcategoryId": "cafe-patisserie"
+      }
+    }
+  },
+  {
+    "id": "cafe-cof-01",
+    "sku": "COF-821",
+    "name": "Classic Cappuccino",
+    "categoryId": "coffee",
+    "category": "Coffee",
+    "price": 185,
+    "currency": "INR",
+    "dietary": "veg",
+    "dietaryTags": [
+      "veg"
+    ],
+    "available": true,
+    "prepTimeMins": 4,
+    "portion": "200 ml",
+    "kitchenStation": "Cafe Bar",
+    "spiceLevel": "Mild",
+    "description": "Double ristretto pulled from Chikmagalur arabica beans topped with steamed milk and dense velvety microfoam.",
+    "menuMemberships": {
+      "cafe": {
+        "categoryId": "coffee",
+        "subcategoryId": "hot-espresso"
+      }
+    }
+  },
+  {
+    "id": "cafe-cof-02",
+    "sku": "COF-822",
+    "name": "Velvet Flat White",
+    "categoryId": "coffee",
+    "category": "Coffee",
+    "price": 195,
+    "currency": "INR",
+    "dietary": "veg",
+    "dietaryTags": [
+      "veg"
+    ],
+    "available": true,
+    "prepTimeMins": 4,
+    "portion": "180 ml",
+    "kitchenStation": "Cafe Bar",
+    "spiceLevel": "Mild",
+    "description": "Double espresso balanced with silky textured whole milk in a warm ceramic cup.",
+    "menuMemberships": {
+      "cafe": {
+        "categoryId": "coffee",
+        "subcategoryId": "hot-espresso"
+      }
+    }
+  },
+  {
+    "id": "cafe-cof-03",
+    "sku": "COF-823",
+    "name": "Double Espresso",
+    "categoryId": "coffee",
+    "category": "Coffee",
+    "price": 145,
+    "currency": "INR",
+    "dietary": "vegan",
+    "dietaryTags": [
+      "vegan"
+    ],
+    "available": true,
+    "prepTimeMins": 3,
+    "portion": "60 ml",
+    "kitchenStation": "Cafe Bar",
+    "spiceLevel": "Mild",
+    "description": "Rich, syrupy double shot of 100% single-estate medium-roast Chikmagalur arabica.",
+    "menuMemberships": {
+      "cafe": {
+        "categoryId": "coffee",
+        "subcategoryId": "hot-espresso"
+      }
+    }
+  },
+  {
+    "id": "menu-bev-03",
+    "sku": "BEV-403",
+    "name": "Single-Origin Cold Brew Tonic",
+    "categoryId": "coffee",
+    "category": "Coffee",
+    "price": 240,
+    "currency": "INR",
+    "dietary": "vegan",
+    "dietaryTags": [
+      "vegan"
+    ],
+    "available": false,
+    "prepTimeMins": 4,
+    "portion": "280 ml",
+    "kitchenStation": "Cafe Bar",
+    "spiceLevel": "Mild",
+    "description": "18-hour Chikmagalur arabica cold brew layered over botanical tonic water and orange peel.",
+    "menuMemberships": {
+      "cafe": {
+        "categoryId": "coffee",
+        "subcategoryId": "cold-brew-iced"
+      }
+    }
+  },
+  {
+    "id": "cafe-cof-04",
+    "sku": "COF-824",
+    "name": "Iced Hazelnut Oat Latte",
+    "categoryId": "coffee",
+    "category": "Coffee",
+    "price": 245,
+    "currency": "INR",
+    "dietary": "vegan",
+    "dietaryTags": [
+      "vegan"
+    ],
+    "available": true,
+    "prepTimeMins": 4,
+    "portion": "300 ml",
+    "kitchenStation": "Cafe Bar",
+    "spiceLevel": "Mild",
+    "description": "Chilled double espresso shaken with roasted hazelnut syrup and creamy barista oat milk over ice.",
+    "menuMemberships": {
+      "cafe": {
+        "categoryId": "coffee",
+        "subcategoryId": "cold-brew-iced"
+      }
+    }
+  },
+  {
+    "id": "cafe-tea-01",
+    "sku": "TEA-841",
+    "name": "Adrak Elaichi Masala Chai",
+    "categoryId": "tea",
+    "category": "Tea",
+    "price": 145,
+    "currency": "INR",
+    "dietary": "veg",
+    "dietaryTags": [
+      "veg"
+    ],
+    "available": true,
+    "prepTimeMins": 6,
+    "portion": "220 ml",
+    "kitchenStation": "Cafe Bar",
+    "spiceLevel": "Mild",
+    "description": "Assam CTC tea simmered with crushed fresh ginger, green cardamom pods, and full-cream milk.",
+    "menuMemberships": {
+      "cafe": {
+        "categoryId": "tea",
+        "subcategoryId": "chai-hot-tea"
+      }
+    }
+  },
+  {
+    "id": "cafe-tea-02",
+    "sku": "TEA-842",
+    "name": "Darjeeling First Flush (Pot)",
+    "categoryId": "tea",
+    "category": "Tea",
+    "price": 185,
+    "currency": "INR",
+    "dietary": "vegan",
+    "dietaryTags": [
+      "vegan"
+    ],
+    "available": true,
+    "prepTimeMins": 5,
+    "portion": "350 ml pot",
+    "kitchenStation": "Cafe Bar",
+    "spiceLevel": "Mild",
+    "description": "Delicate floral single-estate Darjeeling whole-leaf tea steeped fresh in a glass teapot.",
+    "menuMemberships": {
+      "cafe": {
+        "categoryId": "tea",
+        "subcategoryId": "chai-hot-tea"
+      }
+    }
+  },
+  {
+    "id": "cafe-tea-03",
+    "sku": "TEA-843",
+    "name": "Kashmiri Saffron Kahwa",
+    "categoryId": "tea",
+    "category": "Tea",
+    "price": 195,
+    "currency": "INR",
+    "dietary": "vegan",
+    "dietaryTags": [
+      "vegan"
+    ],
+    "available": true,
+    "prepTimeMins": 6,
+    "portion": "240 ml",
+    "kitchenStation": "Cafe Bar",
+    "spiceLevel": "Mild",
+    "description": "Fragrant green tea brewed with cinnamon bark, cardamom, Pampore saffron strands, and slivered almonds.",
+    "menuMemberships": {
+      "cafe": {
+        "categoryId": "tea",
+        "subcategoryId": "chai-hot-tea"
+      }
+    }
+  },
+  {
+    "id": "cafe-tea-04",
+    "sku": "TEA-844",
+    "name": "Peach & Mint Iced Tea",
+    "categoryId": "tea",
+    "category": "Tea",
+    "price": 195,
+    "currency": "INR",
+    "dietary": "vegan",
+    "dietaryTags": [
+      "vegan"
+    ],
+    "available": true,
+    "prepTimeMins": 4,
+    "portion": "320 ml",
+    "kitchenStation": "Cafe Bar",
+    "spiceLevel": "Mild",
+    "description": "Cold-brewed black tea shaken with ripe peach puree, crushed mint, and fresh lemon juice over ice.",
+    "menuMemberships": {
+      "cafe": {
+        "categoryId": "tea",
+        "subcategoryId": "iced-tea"
+      }
+    }
+  },
+  {
+    "id": "cafe-drk-01",
+    "sku": "DRK-459",
+    "name": "Belgian Dark Chocolate Milkshake",
+    "categoryId": "drinks",
+    "category": "Drinks",
+    "price": 255,
+    "currency": "INR",
+    "dietary": "veg",
+    "dietaryTags": [
+      "veg"
+    ],
+    "available": true,
+    "prepTimeMins": 5,
+    "portion": "320 ml",
+    "kitchenStation": "Cafe Bar",
+    "spiceLevel": "Mild",
+    "description": "Thick chocolate milkshake blended with dark cocoa ice cream, chilled whole milk, and shaved chocolate.",
+    "menuMemberships": {
+      "cafe": {
+        "categoryId": "drinks",
+        "subcategoryId": "shakes-smoothies"
+      }
+    }
+  },
+  {
+    "id": "cafe-drk-02",
+    "sku": "DRK-460",
+    "name": "Alphonso Mango & Chia Smoothie",
+    "categoryId": "drinks",
+    "category": "Drinks",
+    "price": 265,
+    "currency": "INR",
+    "dietary": "veg",
+    "dietaryTags": [
+      "veg"
+    ],
+    "available": false,
+    "prepTimeMins": 5,
+    "portion": "320 ml",
+    "kitchenStation": "Cafe Bar",
+    "spiceLevel": "Mild",
+    "description": "Chilled Ratnagiri Alphonso mango and house yogurt smoothie finished with soaked black chia seeds.",
+    "menuMemberships": {
+      "cafe": {
+        "categoryId": "drinks",
+        "subcategoryId": "shakes-smoothies"
+      }
+    }
+  }
+]

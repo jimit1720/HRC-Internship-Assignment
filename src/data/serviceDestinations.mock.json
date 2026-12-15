@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "isMockPlaceholder": true,
+  "placeholderNotice": "Static mock table, room, and stay reference data for the Orders Module. Live occupancy and Rooms & Tables module integration are intentionally not connected.",
+  "tables": [
+    {
+      "id": "mock-table-01",
+      "code": "T-01",
+      "label": "Table 01 · Window Two-Top",
+      "zone": "Main Dining Room",
+      "seatCapacity": 2,
+      "isMock": true
+    },
+    {
+      "id": "mock-table-02",
+      "code": "T-02",
+      "label": "Table 02 · Garden Banquette",
+      "zone": "Main Dining Room",
+      "seatCapacity": 4,
+      "isMock": true
+    },
+    {
+      "id": "mock-table-03",
+      "code": "T-03",
+      "label": "Table 03 · Chef Counter",
+      "zone": "Main Dining Room",
+      "seatCapacity": 4,
+      "isMock": true
+    },
+    {
+      "id": "mock-table-04",
+      "code": "T-04",
+      "label": "Table 04 · Private Alcove",
+      "zone": "Main Dining Room",
+      "seatCapacity": 6,
+      "isMock": true
+    },
+    {
+      "id": "mock-table-05",
+      "code": "C-01",
+      "label": "Café Table 01 · Verandah",
+      "zone": "Artisan Café",
+      "seatCapacity": 2,
+      "isMock": true
+    },
+    {
+      "id": "mock-table-06",
+      "code": "C-02",
+      "label": "Café Table 02 · Courtyard",
+      "zone": "Artisan Café",
+      "seatCapacity": 4,
+      "isMock": true
+    }
+  ],
+  "rooms": [
+    {
+      "id": "mock-room-101",
+      "number": "101",
+      "label": "Room 101 · Courtyard Deluxe",
+      "floor": "1st Floor",
+      "wing": "East Wing",
+      "mockStayRef": "MOCK-STAY-101",
+      "isMock": true
+    },
+    {
+      "id": "mock-room-102",
+      "number": "102",
+      "label": "Room 102 · Courtyard Deluxe",
+      "floor": "1st Floor",
+      "wing": "East Wing",
+      "mockStayRef": "MOCK-STAY-102",
+      "isMock": true
+    },
+    {
+      "id": "mock-room-201",
+      "number": "201",
+      "label": "Room 201 · Heritage Suite",
+      "floor": "2nd Floor",
+      "wing": "Heritage Wing",
+      "mockStayRef": "MOCK-STAY-201",
+      "isMock": true
+    },
+    {
+      "id": "mock-room-204",
+      "number": "204",
+      "label": "Room 204 · Verandah King",
+      "floor": "2nd Floor",
+      "wing": "Heritage Wing",
+      "mockStayRef": "MOCK-STAY-204",
+      "isMock": true
+    },
+    {
+      "id": "mock-room-301",
+      "number": "301",
+      "label": "Room 301 · Terrace Residence",
+      "floor": "3rd Floor",
+      "wing": "Penthouse Level",
+      "mockStayRef": "MOCK-STAY-301",
+      "isMock": true
+    }
+  ]
+}
